@@ -32,8 +32,21 @@
   
 
 ## Testing
+    * Write 3-4 test cases
+    * Test codes even it handles error cases and machine crashes
 
 ## Program Design
    * Do not use dummy interface;
-   * Use local variable inside the method if it is really needed
-   * 
+   * Use local variable inside the method if it is really needed 
+   * Do not use three dimensional arrays
+   * Do not reverse the parameters
+     Ex: drawRectangle(height, width) to drawRectangle(width, height)
+   * Methods should not have side effects
+   
+## Coding Obfuscation
+   * Long lines must be avoided
+   * Do not convert indirectly
+   * Avoid too much nested loops
+   * Use exceptions handler when needed
+   * After every if else, loop statements, indent the code with 3 spaces
+   * Do not hide error recovery code
