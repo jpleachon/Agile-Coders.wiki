@@ -1,6 +1,5 @@
-     __       ___    __  __  __  ___ __  __               
- /\ / _`||   |__    /  `/  \|  \|__ |__)/__`   |  |||__/| 
-/~~\\__>||___|___   \__,\__/|__/|___|  \.__/   |/\|||  \| 
+ ![](http://postimg.org/image/ugog9wcst/)
+       
                                                           
 Developers may look at the **Coding Standards** found [here](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards)
 
