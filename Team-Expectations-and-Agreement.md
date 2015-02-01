@@ -37,8 +37,8 @@ GROUP NAME: Agile Coders
 ## TEAM EXPECTATIONS:
 
 ### Work Quality or Project standards
-(What is a realistic level of quality for team presentations, collaborative writing, individual research, preparation of drafts, peer reviews, etc.?):
-> answer
+
+> All work or projects such as team presentations, collaborative writing, individual research, preparation of drafts, etc. must go through and be evaluated by the QAs before submission.
 
 ### Team Participation
 
@@ -54,7 +54,7 @@ GROUP NAME: Agile Coders
 ### Personal Accountability
 
 1. Expected individual attendance, punctuality, and participation at all team meetings:
-> answer
+> All members are expected to attend meetings and be there in time unless with reasonable excuse.
 
 2. Identifying specific tasks and responsibilities:
 
