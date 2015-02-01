@@ -1,6 +1,6 @@
-Coding Standards
+# ## # Coding Standards
 
-I. Structure
+## I. Structure
     * Add a single space after each comma delimiter;
     * Add a single space around binary operators (==, &&, ...), with the exception of the concatenation   
       (.) operator;
@@ -18,7 +18,7 @@ I. Structure
     * Use parentheses when instantiating classes regardless of the number of arguments the constructor 
       has;
 
-Naming
+## Naming
 
     * Use camelCase, not underscores, for variable, function and method names, arguments;
     * Method names that are long and containing several words can be partially named with acronyms; 
