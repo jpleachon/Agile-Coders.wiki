@@ -21,10 +21,19 @@
 ## Naming
 
     * Use camelCase, not underscores, for variable, function and method names, arguments;
-    * Method names that are long and containing several words can be partially named with acronyms; 
-
+    * Method names that are long and containing several words can be partially named with acronyms;
+    * Do not misspell function and variable names;
+           Ex: isValed (isValid), int saerch (search) 
+    * Do not use Bedazzling names;
+           Ex: marrypoppins = (superman + starship) /god;
+    * Do not use misleading names;
+    * Do not use variables like ii,jj,kk;
 ## Documentation
+  
 
 ## Testing
 
 ## Program Design
+   * Do not use dummy interface;
+   * Use local variable inside the method if it is really needed
+   * 
