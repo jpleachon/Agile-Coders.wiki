@@ -35,10 +35,12 @@
   
 
 ## Testing
+
     * Write 3-4 test cases;
     * Test codes even it handles error cases and machine crashes;
 
 ## Program Design
+
    * Do not use dummy interface;
    * Use local variable inside the method if it is really needed; 
    * Do not use three dimensional arrays;
@@ -47,6 +49,7 @@
    * Methods should not have side effects;
    
 ## Coding Obfuscation
+
    * Long lines must be avoided;
    * Do not convert indirectly;
    * Avoid too much nested loops;
