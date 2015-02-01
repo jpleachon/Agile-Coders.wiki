@@ -1,4 +1,4 @@
-# ## # Coding Standards
+# Coding Standards
 
 ## I. Structure
     * Add a single space after each comma delimiter;
@@ -21,7 +21,7 @@
 ## Naming
 
     * Use camelCase, not underscores, for variable, function and method names, arguments;
-    * Method names that are long and containing several words can be partially named with acronyms;
+    * Naming of methods should be based generally on its task/function
     * Do not misspell function and variable names;
            Ex: isValed (isValid), int saerch (search) 
     * Do not use Bedazzling names;
@@ -33,6 +33,10 @@
     * Do not use similar-sounding, similar looking variable names
 
 ## Documentation
+
+    * Comments on the output Nested loops and conditions, functions are encouraged for easier maintenance 
+      and efficiency
+    * Complex calculations should also have its comments .
   
 
 ## Testing
