@@ -17,7 +17,7 @@
     * Use parentheses when instantiating classes regardless of the number of arguments the constructor 
       has;
 
-## Naming
+## II. Naming
 
     * Use camelCase, not underscores, for variable, function and method names, arguments;
     * Naming of methods should be based generally on its task/function
@@ -31,19 +31,19 @@
            Ex: openParen, slash, asterisk, equals
     * Do not use similar-sounding, similar looking variable names
 
-## Documentation
+## III. Documentation
 
     * Comments on the output Nested loops and conditions, functions are encouraged for easier maintenance 
       and efficiency
     * Complex calculations should also have its comments .
   
 
-## Testing
+## IV. Testing
 
     * Write 3-4 test cases;
     * Test codes even it handles error cases and machine crashes;
 
-## Program Design
+## V. Program Design
 
     * Do not use dummy interface;
     * Use local variable inside the method if it is really needed; 
@@ -52,7 +52,7 @@
       Ex: drawRectangle(height, width) to drawRectangle(width, height);
     * Methods should not have side effects;
    
-## Coding Obfuscation
+## VI. Coding Obfuscation
 
     * Long lines must be avoided;
     * Do not convert indirectly;
