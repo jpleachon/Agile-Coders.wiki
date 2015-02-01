@@ -7,7 +7,7 @@ Other members might want to take a look at the **Team Expectations and Agreement
 
 **Contents**
     
-    A. [Coding Standards](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards)
+    A. [here](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards)
 
             I. [Structure](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#i-structure)
 
