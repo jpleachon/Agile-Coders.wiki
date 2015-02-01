@@ -1,5 +1,4 @@
- ![](http://postimg.org/image/ugog9wcst/)
-       
+![](http://s22.postimg.org/71b4iaifl/Screenshot_from_2015_02_01_01_36_21.png)       
                                                           
 Developers may look at the **Coding Standards** found [here](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards)
 
