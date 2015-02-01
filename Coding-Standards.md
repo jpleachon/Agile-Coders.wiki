@@ -1,4 +1,3 @@
-# Coding Standards
 
 ## I. Structure
     * Add a single space after each comma delimiter;
