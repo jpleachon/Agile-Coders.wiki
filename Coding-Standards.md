@@ -46,7 +46,7 @@
     * Use local variable inside the method if it is really needed; 
     * Do not use three dimensional arrays;
     * Do not reverse the parameters;
-     Ex: drawRectangle(height, width) to drawRectangle(width, height);
+      Ex: drawRectangle(height, width) to drawRectangle(width, height);
     * Methods should not have side effects;
    
 ## Coding Obfuscation
