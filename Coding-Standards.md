@@ -22,3 +22,9 @@
 
     * Use camelCase, not underscores, for variable, function and method names, arguments;
     * Method names that are long and containing several words can be partially named with acronyms; 
+
+## Documentation
+
+## Testing
+
+## Program Design
