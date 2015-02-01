@@ -31,6 +31,7 @@
     * Do not use mathematical operators for variable names
            Ex: openParen, slash, asterisk, equals
     * Do not use similar-sounding, similar looking variable names
+
 ## Documentation
   
 
