@@ -26,7 +26,10 @@
     * Do not use Bedazzling names;
            Ex: marrypoppins = (superman + starship) /god;
     * Do not use misleading names;
-    * Do not use variables like ii,jj,kk;
+           Ex: The method name isValid(x) should check if x is a valid value but instead, the developer named that
+               method to addValue(x)
+    * Do not use repeating alphabet variables;
+           Ex: ii,jj,kk
     * Do not use mathematical operators for variable names
            Ex: openParen, slash, asterisk, equals
     * Do not use similar-sounding, similar looking variable names
@@ -48,8 +51,6 @@
     * Do not use dummy interface;
     * Use local variable inside the method if it is really needed; 
     * Do not use three dimensional arrays;
-    * Do not reverse the parameters;
-      Ex: drawRectangle(height, width) to drawRectangle(width, height);
     * Methods should not have side effects;
    
 ## VI. Coding Obfuscation
@@ -59,7 +60,6 @@
     * Avoid too much nested loops;
     * Use exceptions handler when needed;
     * After every if else, loop statements, indent the code with 3 spaces;
-    * Do not hide error recovery code;
     * Do not use confounding imports;
       Ex : import MyPackage.Read; 
            import MyPackage.Write
