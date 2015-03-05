@@ -61,13 +61,13 @@
     * Use exceptions handler when needed;
     * After every if else, loop statements, indent the code with 4 spaces;
     * After every try catch statements, indent the code with 5 spaces;
-    Ex : try{
-              String dBname = "bank";
-              String host="jdbc:mysql://localhost:3306/bank";
-              String username="root";
-              String password="root";
-              Connection con = DriverManager.getConnection( host, username, password );
-         }catch(SQLException e){
+      Ex : try{
+                String dBname = "bank";
+                String host="jdbc:mysql://localhost:3306/bank";
+                String username="root";
+                String password="root";
+                Connection con = DriverManager.getConnection( host, username, password );
+           }catch(SQLException e){
     * Indent the error message after the catch statement with 5 spaces
       Ex :  }catch(SQLException e){
                  System.out.println(e.getMessage());
